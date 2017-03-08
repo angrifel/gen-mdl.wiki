@@ -1,1 +1,1 @@
-Welcome to the mdlgen wiki!
+Welcome to the genmdl wiki!
